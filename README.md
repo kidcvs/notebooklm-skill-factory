@@ -2,6 +2,8 @@
 
 > Turn domain knowledge into Claude Code skills — NotebookLM research → structured SKILL.md generation → automated validation pipeline.
 
+[中文文档](README.zh-CN.md)
+
 ## What It Does
 
 Manually writing SKILL.md files is slow: research takes hours, hallucinations creep in, and iteration is painful. This skill orchestrates a 4-phase pipeline that combines NotebookLM's source-grounded research with Claude Code's execution:
