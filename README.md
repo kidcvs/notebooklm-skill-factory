@@ -40,17 +40,25 @@ The skill will:
 3. Extract a complete, validated SKILL.md
 4. Test it and iterate if needed
 
-## Manual Installation
+## Installation
 
-```bash
-# Copy to skills directory
-cp -r notebooklm-skill-factory ~/.claude/skills/
-```
-
-Or install via ClawHub:
+### ClawHub (recommended)
 
 ```bash
 clawhub install notebooklm-skill-factory
+```
+
+### Manual
+
+```bash
+git clone https://github.com/kidcvs/notebooklm-skill-factory.git
+cp -r notebooklm-skill-factory ~/.claude/skills/
+```
+
+Or for Hermes:
+
+```bash
+cp -r notebooklm-skill-factory ~/.hermes/skills/
 ```
 
 ## File Structure
@@ -63,11 +71,19 @@ clawhub install notebooklm-skill-factory
     └── skill-extraction-prompt.md         # Prompt templates for extraction
 ```
 
+## Supported Platforms
+
+| Platform | Status | Install |
+|----------|:------:|---------|
+| Claude Code | ✅ | ClawHub / Manual |
+| OpenClaw | ✅ | ClawHub / Manual |
+| Hermes | ✅ | Manual |
+
 ## Dependencies
 
 - [NotebookLM CLI](https://github.com/UseClawPro/notebooklm) — `notebooklm` command
 - Python 3.10+ (stdlib only, no pip packages)
-- Claude Code with `skill-creator` and `skill-vetter` skills
+- `skill-creator` and `skill-vetter` skills (for validation phase)
 
 ## License
 

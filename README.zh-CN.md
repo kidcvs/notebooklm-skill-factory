@@ -40,18 +40,34 @@ notebooklm login        # 浏览器弹出 Google OAuth 授权
 3. 提取完整、通过验证的 SKILL.md
 4. 测试并在需要时迭代优化
 
-## 手动安装
+## 安装
 
-```bash
-# 复制到 skills 目录
-cp -r notebooklm-skill-factory ~/.claude/skills/
-```
-
-或通过 ClawHub 安装：
+### ClawHub（推荐）
 
 ```bash
 clawhub install notebooklm-skill-factory
 ```
+
+### 手动安装
+
+```bash
+git clone https://github.com/kidcvs/notebooklm-skill-factory.git
+cp -r notebooklm-skill-factory ~/.claude/skills/
+```
+
+Hermes 环境：
+
+```bash
+cp -r notebooklm-skill-factory ~/.hermes/skills/
+```
+
+### 适用平台
+
+| 平台 | 状态 | 安装方式 |
+|------|:----:|--------|
+| Claude Code | ✅ | ClawHub / 手动 |
+| OpenClaw | ✅ | ClawHub / 手动 |
+| Hermes | ✅ | 手动 |
 
 ## 文件结构
 
